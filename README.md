@@ -3,11 +3,11 @@
 
 # Hola, soy Ray 👋
 
-### Full Stack Developer & Graphic Designer | Sevilla, España
+### Desarrollador Full-stack Junior | Sevilla, España
 
-Me dedico a crear soluciones digitales a problemas reales. Puedes encontrar más sobre mí y mis proyectos en mi [**Portafolio Oficial**](https://dev.rayelus.com) 
+Me dedico a crear soluciones digitales a problemas reales. Actualmente trabajo en **SEIDOR Opentrends**. Puedes encontrar más sobre mí y mis proyectos en mi [**Portafolio Web**](https://dev.rayelus.com).
 
-- **Perfil:** Tengo 19 años (nací el 28 de agosto).
+- **Perfil:** Tengo 20 años (nací el 28 de agosto).
 - **Intereses:** Informática, nuevas tecnologías y desarrollo web.
 - **Hobbies:** Videojuegos de todo tipo y música electrónica.
 
