@@ -15,11 +15,10 @@ Me dedico a crear soluciones digitales a problemas reales. Actualmente trabajo e
 
 | _Proyecto_ | _Descripción_ | _Tecnologías_ | _URL_ |
 | :--- | :--- | :--- | :--- |
-| **Pollnow** | Fundador, crea eventos digitales de formato gala. | React TS, Next.js, Tailwind CSS, Prisma, PostgreSQL | [**Repo**](https://github.com/rayelus5/pollnow) - [**Visitar**](https://pollnow.es) |
+| **Pollnow** | Fundador, crea eventos digitales de formato gala. | React TS, Next.js, Tailwind CSS, Prisma, PostgreSQL | [**Visitar**](https://www.pollnow.es) |
 | **RAI Music** | Líder de desarrollo, plataforma de producción musical. | React TS, Next.js, Tailwind CSS, Supabase | [**Visitar**](https://www.raimusic.es/) |
-| **Chaotic Loom** | Creador y diseñador del Frontend de la web | React TS, Next.js, Tailwind CSS, Rust, PostgreSQL | [**Visitar**](https://chaotic-loom.com) |
-| **Arandor** | Fundador, un juego RPG clásico de terminal | HTML, CSS, JavaScript | [**Visitar**](https://arandor.es) |
-| **TCG Shop Finder** | CEO, busca tiendas de TCG en España. | React TS, Next.js, Tailwind CSS, Prisma, PostgreSQL | [**Visitar**](https://tcgshopfinder.es) |
+| **Galaxy Survivor** | Roguelite de hordas gratis en el navegador. | React TS, Fastify, Tailwind CSS, PostgreSQL  | [**Visitar**](https://galaxysurvivor.es/) |
+| **TCG Shop Finder** | CEO, busca tiendas de TCG en España. | React TS, Next.js, Tailwind CSS, Prisma, PostgreSQL | [**Visitar**](https://www.tcgshopfinder.es) |
 
 <div align="center">
 
@@ -84,7 +83,7 @@ Me dedico a crear soluciones digitales a problemas reales. Actualmente trabajo e
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="docker logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50" alt="aws logo"  />
+  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg" height="50" alt="aws logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
   <img width="12" />
