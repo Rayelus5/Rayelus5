@@ -1,102 +1,28 @@
-<img width="1400" height="349" alt="linkedinrayelusbanner" src="https://github.com/user-attachments/assets/3eb58c1e-ffbf-4b9c-9af2-e2727da0dd5a" />
+<div align="center"><img src="./daw/01-cabecera.svg" width="100%" align="top" alt="Rayelus. Estudié DAW, este es mi DAW. Soy Ray, desarrollador full-stack junior en SEIDOR Opentrends, Sevilla." /><a href="https://www.pollnow.es"><img src="./daw/02-pollnow.svg" width="100%" align="top" alt="Pollnow (fundador): galas, tierlists, encuestas y dibujo con voto en directo" /></a><a href="https://galaxysurvivor.es/"><img src="./daw/03-galaxy-survivor.svg" width="100%" align="top" alt="Galaxy Survivor (creador): roguelite de hordas gratis, directo en el navegador" /></a><a href="https://www.raimusic.es/"><img src="./daw/04-rai-music.svg" width="100%" align="top" alt="RAI Music (líder de desarrollo): producción musical y canciones originales" /></a><a href="https://www.tcgshopfinder.es"><img src="./daw/05-tcg-shop-finder.svg" width="100%" align="top" alt="TCG Shop Finder (fundador): tiendas de cartas de España, con lista de espera abierta" /></a><img src="./daw/06-pads.svg" width="100%" align="top" alt="Tecnologías que uso, una por pad. La lista completa está en la versión en texto." /><img src="./daw/07-secuenciador.svg" width="100%" align="top" alt="Mi año en GitHub como secuenciador: 2.107 contribuciones" /><a href="https://cdn.jsdelivr.net/gh/Rayelus5/Rayelus5@main/daw/mi-ano-en-github.mp4"><img src="./daw/08-escuchar.svg" width="100%" align="top" alt="Escucha cómo suena mi año: cada día es una nota" /></a><img src="./daw/09-salida.svg" width="100%" align="top" alt="Hay una pista libre para tu proyecto. Abierto a freelance de diseño y desarrollo web, y a colaboraciones." /><a href="https://dev.rayelus.com"><img src="./daw/10-portfolio.svg" width="33.4%" align="top" alt="Portfolio: dev.rayelus.com" /></a><a href="https://www.linkedin.com/in/rayelus/"><img src="./daw/11-linkedin.svg" width="33.2%" align="top" alt="LinkedIn: in/rayelus" /></a><a href="mailto:rayelus@proton.me"><img src="./daw/12-email.svg" width="33.4%" align="top" alt="Email: rayelus@proton.me" /></a></div>
 
+<br />
 
-# Hola, soy Ray 👋
+<details>
+<summary><b>Versión en texto</b></summary>
 
-### Desarrollador Full-stack Junior | Sevilla, España
+<br />
 
-Me dedico a crear soluciones digitales a problemas reales. Actualmente trabajo en **SEIDOR Opentrends**. Puedes encontrar más sobre mí y mis proyectos en mi [**Portafolio Web**](https://dev.rayelus.com).
+**Ray** · Desarrollador full-stack junior en SEIDOR Opentrends · Sevilla, España
 
-- **Perfil:** Tengo 20 años (nací el 28 de agosto).
-- **Intereses:** Informática, nuevas tecnologías y desarrollo web.
-- **Hobbies:** Videojuegos de todo tipo y música electrónica.
-
-## Proyectos Destacados
-
-| _Proyecto_ | _Descripción_ | _Tecnologías_ | _URL_ |
+| Proyecto | Rol | Qué es | Tecnologías |
 | :--- | :--- | :--- | :--- |
-| **Pollnow** | Fundador, crea eventos digitales de formato gala. | React TS, Next.js, Tailwind CSS, Prisma, PostgreSQL | [**Visitar**](https://www.pollnow.es) |
-| **RAI Music** | Líder de desarrollo, plataforma de producción musical. | React TS, Next.js, Tailwind CSS, Supabase | [**Visitar**](https://www.raimusic.es/) |
-| **Galaxy Survivor** | Roguelite de hordas gratis en el navegador. | React TS, Fastify, Tailwind CSS, PostgreSQL  | [**Visitar**](https://galaxysurvivor.es/) |
-| **TCG Shop Finder** | CEO, busca tiendas de TCG en España. | React TS, Next.js, Tailwind CSS, Prisma, PostgreSQL | [**Visitar**](https://www.tcgshopfinder.es) |
+| [**Pollnow**](https://www.pollnow.es) | Fundador | Galas, tierlists, encuestas y concursos de dibujo con votación en directo | React, TypeScript, Next.js, Tailwind CSS, Prisma, PostgreSQL |
+| [**Galaxy Survivor**](https://galaxysurvivor.es/) | Creador | Roguelite de hordas gratis en el navegador | React, TypeScript, Fastify, Tailwind CSS, PostgreSQL |
+| [**RAI Music**](https://www.raimusic.es/) | Líder de desarrollo | Producción musical y composición de canciones originales | React, TypeScript, Next.js, Tailwind CSS, Supabase |
+| [**TCG Shop Finder**](https://www.tcgshopfinder.es) | Fundador | Buscador de tiendas de cartas coleccionables en España | React, TypeScript, Next.js, Tailwind CSS, Prisma, PostgreSQL |
 
-<div align="center">
+- **Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend y datos:** Node.js, Fastify, Java, Python, PostgreSQL, MySQL, Prisma, Supabase, Neon
+- **Cloud y DevOps:** Vercel, Netlify, Cloudflare, Docker, AWS, Git, Linux
+- **Diseño y herramientas:** Figma, Photoshop, Postman, VS Code
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
-| :---: |
-| <br> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=¡Contacta+conmigo!;%C2%BFHablamos%3F;Collaborate+with+me;rayelus@proton.me" alt="Typing SVG" /></a> <br><br> <a href="https://www.linkedin.com/in/rayelus/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp; <a href="https://dev.rayelus.com"><img src="https://img.shields.io/badge/Portfolio-EE3939?style=for-the-badge&logo=firefox&logoColor=white" /></a> &nbsp; <a href="mailto:rayelus@proton.me"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <br><br> |
+Gran parte de mi trabajo está en repositorios privados o bajo acuerdos de confidencialidad.
 
-</div>
+**Contacto:** [Portfolio](https://dev.rayelus.com) · [LinkedIn](https://www.linkedin.com/in/rayelus/) · [rayelus@proton.me](mailto:rayelus@proton.me)
 
-> [!IMPORTANT]
-> Gran parte de mi desarrollo profesional se centra en **repositorios privados** y entornos corporativos bajo **acuerdos de confidencialidad**. No obstante, estoy expandiendo mi presencia en la comunidad **Open Source**, compartiendo herramientas y proyectos que reflejen mi evolución técnica actual.
-
-> [!TIP]
-> **Enfoque actual:** Estoy abierto a colaboraciones en proyectos de código abierto/privado y oportunidades de diseño/desarrollo web freelance.
-
-## Tecnologías y Herramientas que uso
-
-### · Frontend
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="50" alt="tailwindcss logo"  />
-</div>
-
-### · Backend
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-</div>
-
-### · Base de Datos y ORM
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="50" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://i.ibb.co/hJR1mgk3/image-removebg-preview-26.png" height="50" alt="neon logo"  />
-</div>
-
-### · DevOps, Cloud & Hosting
-<div align="left">
-  <img src="https://i.ibb.co/bjTCZWbX/vercel.png" height="50" alt="vercel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" height="50" alt="netlify logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" height="50" alt="cloudflare logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg" height="50" alt="aws logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50" alt="linux logo"  />
-</div>
-
-### · Diseño y Herramientas
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="50" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="50" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="50" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="vscode logo"  />
-</div>
+</details>
