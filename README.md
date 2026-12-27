@@ -3,8 +3,6 @@
   <img src="assets/header-light.svg" width="100%" alt="Ray, desarrollador full-stack junior en SEIDOR Opentrends, Sevilla">
 </picture>
 
-<br>
-
 Desarrollo aplicaciones web de principio a fin, de la interfaz a la base de datos. En el trabajo, en SEIDOR Opentrends; fuera de él, en proyectos propios que puedes visitar aquí abajo. Estoy abierto a colaboraciones y a encargos freelance.
 
 ## Proyectos
@@ -34,7 +32,7 @@ Desarrollo aplicaciones web de principio a fin, de la interfaz a la base de dato
     <td width="50%" valign="top">
       <a href="https://www.tcgshopfinder.es"><img src="assets/tcg-shop-finder.webp" width="100%" alt="Portada de TCG Shop Finder"></a>
       <h3><a href="https://www.tcgshopfinder.es">TCG Shop Finder</a></h3>
-      <p>Buscador de tiendas de cartas coleccionables en España.</p>
+      <p>Buscador de tiendas de cartas coleccionables en España, con lista de espera abierta.</p>
       <p><sub>Fundador. React, TypeScript, Next.js, Tailwind CSS, Prisma, PostgreSQL</sub></p>
     </td>
   </tr>
